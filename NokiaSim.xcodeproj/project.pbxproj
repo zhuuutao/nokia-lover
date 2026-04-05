@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8B2409512EADDF9F00CED88D /* NISC18030.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8B2409502EADDF9F00CED88D /* NISC18030.ttf */; };
+		8B2409552EADE2AA00CED88D /* FontLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B2409542EADE2A800CED88D /* FontLoader.swift */; };
+		8B62ED1E2EAF387F007EC623 /* track1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8B62ED1B2EAF387F007EC623 /* track1.mp3 */; };
+		8B62ED1F2EAF387F007EC623 /* track2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8B62ED1C2EAF387F007EC623 /* track2.mp3 */; };
+		8B62ED202EAF387F007EC623 /* track3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8B62ED1D2EAF387F007EC623 /* track3.mp3 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8B2408F92EADD1E300CED88D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +32,14 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		8B2408EB2EADD1E200CED88D /* nokia-lover.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "nokia-lover.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		8B2408F82EADD1E300CED88D /* nokia-loverTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "nokia-loverTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		8B2409022EADD1E300CED88D /* nokia-loverUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "nokia-loverUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B2408EB2EADD1E200CED88D /* NokiaSim.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NokiaSim.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B2408F82EADD1E300CED88D /* NokiaSimTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NokiaSimTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B2409022EADD1E300CED88D /* NokiaSimUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NokiaSimUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B2409502EADDF9F00CED88D /* NISC18030.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = NISC18030.ttf; sourceTree = "<group>"; };
+		8B2409542EADE2A800CED88D /* FontLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontLoader.swift; sourceTree = "<group>"; };
+		8B62ED1B2EAF387F007EC623 /* track1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = track1.mp3; sourceTree = "<group>"; };
+		8B62ED1C2EAF387F007EC623 /* track2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = track2.mp3; sourceTree = "<group>"; };
+		8B62ED1D2EAF387F007EC623 /* track3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = track3.mp3; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +88,8 @@
 		8B2408E22EADD1E200CED88D = {
 			isa = PBXGroup;
 			children = (
+				8B62ED1A2EAF3870007EC623 /* music */,
+				8B2409532EADE0C600CED88D /* Fonts */,
 				8B2408ED2EADD1E200CED88D /* nokia-lover */,
 				8B2408FB2EADD1E300CED88D /* nokia-loverTests */,
 				8B2409052EADD1E300CED88D /* nokia-loverUITests */,
@@ -85,19 +100,38 @@
 		8B2408EC2EADD1E200CED88D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8B2408EB2EADD1E200CED88D /* nokia-lover.app */,
-				8B2408F82EADD1E300CED88D /* nokia-loverTests.xctest */,
-				8B2409022EADD1E300CED88D /* nokia-loverUITests.xctest */,
+				8B2408EB2EADD1E200CED88D /* NokiaSim.app */,
+				8B2408F82EADD1E300CED88D /* NokiaSimTests.xctest */,
+				8B2409022EADD1E300CED88D /* NokiaSimUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8B2409532EADE0C600CED88D /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				8B2409542EADE2A800CED88D /* FontLoader.swift */,
+				8B2409502EADDF9F00CED88D /* NISC18030.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		8B62ED1A2EAF3870007EC623 /* music */ = {
+			isa = PBXGroup;
+			children = (
+				8B62ED1B2EAF387F007EC623 /* track1.mp3 */,
+				8B62ED1C2EAF387F007EC623 /* track2.mp3 */,
+				8B62ED1D2EAF387F007EC623 /* track3.mp3 */,
+			);
+			path = music;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8B2408EA2EADD1E200CED88D /* nokia-lover */ = {
+		8B2408EA2EADD1E200CED88D /* NokiaSim */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8B24090C2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-lover" */;
+			buildConfigurationList = 8B24090C2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSim" */;
 			buildPhases = (
 				8B2408E72EADD1E200CED88D /* Sources */,
 				8B2408E82EADD1E200CED88D /* Frameworks */,
@@ -110,16 +144,16 @@
 			fileSystemSynchronizedGroups = (
 				8B2408ED2EADD1E200CED88D /* nokia-lover */,
 			);
-			name = "nokia-lover";
+			name = NokiaSim;
 			packageProductDependencies = (
 			);
 			productName = "nokia-lover";
-			productReference = 8B2408EB2EADD1E200CED88D /* nokia-lover.app */;
+			productReference = 8B2408EB2EADD1E200CED88D /* NokiaSim.app */;
 			productType = "com.apple.product-type.application";
 		};
-		8B2408F72EADD1E300CED88D /* nokia-loverTests */ = {
+		8B2408F72EADD1E300CED88D /* NokiaSimTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8B24090F2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-loverTests" */;
+			buildConfigurationList = 8B24090F2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSimTests" */;
 			buildPhases = (
 				8B2408F42EADD1E300CED88D /* Sources */,
 				8B2408F52EADD1E300CED88D /* Frameworks */,
@@ -133,16 +167,16 @@
 			fileSystemSynchronizedGroups = (
 				8B2408FB2EADD1E300CED88D /* nokia-loverTests */,
 			);
-			name = "nokia-loverTests";
+			name = NokiaSimTests;
 			packageProductDependencies = (
 			);
 			productName = "nokia-loverTests";
-			productReference = 8B2408F82EADD1E300CED88D /* nokia-loverTests.xctest */;
+			productReference = 8B2408F82EADD1E300CED88D /* NokiaSimTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		8B2409012EADD1E300CED88D /* nokia-loverUITests */ = {
+		8B2409012EADD1E300CED88D /* NokiaSimUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8B2409122EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-loverUITests" */;
+			buildConfigurationList = 8B2409122EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSimUITests" */;
 			buildPhases = (
 				8B2408FE2EADD1E300CED88D /* Sources */,
 				8B2408FF2EADD1E300CED88D /* Frameworks */,
@@ -156,11 +190,11 @@
 			fileSystemSynchronizedGroups = (
 				8B2409052EADD1E300CED88D /* nokia-loverUITests */,
 			);
-			name = "nokia-loverUITests";
+			name = NokiaSimUITests;
 			packageProductDependencies = (
 			);
 			productName = "nokia-loverUITests";
-			productReference = 8B2409022EADD1E300CED88D /* nokia-loverUITests.xctest */;
+			productReference = 8B2409022EADD1E300CED88D /* NokiaSimUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +220,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8B2408E62EADD1E200CED88D /* Build configuration list for PBXProject "nokia-lover" */;
+			buildConfigurationList = 8B2408E62EADD1E200CED88D /* Build configuration list for PBXProject "NokiaSim" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +234,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8B2408EA2EADD1E200CED88D /* nokia-lover */,
-				8B2408F72EADD1E300CED88D /* nokia-loverTests */,
-				8B2409012EADD1E300CED88D /* nokia-loverUITests */,
+				8B2408EA2EADD1E200CED88D /* NokiaSim */,
+				8B2408F72EADD1E300CED88D /* NokiaSimTests */,
+				8B2409012EADD1E300CED88D /* NokiaSimUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -212,6 +246,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8B62ED1E2EAF387F007EC623 /* track1.mp3 in Resources */,
+				8B62ED1F2EAF387F007EC623 /* track2.mp3 in Resources */,
+				8B62ED202EAF387F007EC623 /* track3.mp3 in Resources */,
+				8B2409512EADDF9F00CED88D /* NISC18030.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +274,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8B2409552EADE2AA00CED88D /* FontLoader.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,12 +297,12 @@
 /* Begin PBXTargetDependency section */
 		8B2408FA2EADD1E300CED88D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8B2408EA2EADD1E200CED88D /* nokia-lover */;
+			target = 8B2408EA2EADD1E200CED88D /* NokiaSim */;
 			targetProxy = 8B2408F92EADD1E300CED88D /* PBXContainerItemProxy */;
 		};
 		8B2409042EADD1E300CED88D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8B2408EA2EADD1E200CED88D /* nokia-lover */;
+			target = 8B2408EA2EADD1E200CED88D /* NokiaSim */;
 			targetProxy = 8B2409032EADD1E300CED88D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -400,6 +439,8 @@
 				DEVELOPMENT_TEAM = CYW69RX66V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "NokiaSim-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要访问相机以显示预览效果";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +473,8 @@
 				DEVELOPMENT_TEAM = CYW69RX66V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "NokiaSim-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要访问相机以显示预览效果";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -472,7 +515,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/nokia-lover.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/nokia-lover";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NokiaSim.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NokiaSim";
 			};
 			name = Debug;
 		};
@@ -494,7 +537,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/nokia-lover.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/nokia-lover";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NokiaSim.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NokiaSim";
 			};
 			name = Release;
 		};
@@ -541,7 +584,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8B2408E62EADD1E200CED88D /* Build configuration list for PBXProject "nokia-lover" */ = {
+		8B2408E62EADD1E200CED88D /* Build configuration list for PBXProject "NokiaSim" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8B24090A2EADD1E300CED88D /* Debug */,
@@ -550,7 +593,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8B24090C2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-lover" */ = {
+		8B24090C2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSim" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8B24090D2EADD1E300CED88D /* Debug */,
@@ -559,7 +602,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8B24090F2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-loverTests" */ = {
+		8B24090F2EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSimTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8B2409102EADD1E300CED88D /* Debug */,
@@ -568,7 +611,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8B2409122EADD1E300CED88D /* Build configuration list for PBXNativeTarget "nokia-loverUITests" */ = {
+		8B2409122EADD1E300CED88D /* Build configuration list for PBXNativeTarget "NokiaSimUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8B2409132EADD1E300CED88D /* Debug */,

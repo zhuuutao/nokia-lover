@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App 主入口 -->
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+
+	<!-- 隐藏状态栏 -->
+	<key>UIStatusBarHidden</key>
+	<true/>
+
+	<!-- 支持方向 -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+
+	<!-- 注册像素字体 -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>NISC18030.ttf</string>
+	</array>
+
+	<!-- 权限说明（相机 + 相册） -->
+	<key>NSCameraUsageDescription</key>
+	<string>需要使用相机以进行预览和拍照。</string>
+
+	<key>NSPhotoLibraryAddOnlyUsageDescription</key>
+	<string>需要将拍摄的照片保存到相册。</string>
+
+	<!-- 如果低版本 iOS 不支持 AddOnly，则使用此项 -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>需要保存照片到相册。</string>
+
+	<!-- 基本信息 -->
+	<key>CFBundleName</key>
+	<string>NokiaSim</string>
+	<key>CFBundleDisplayName</key>
+	<string>NokiaSim</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+</dict>
+</plist>
